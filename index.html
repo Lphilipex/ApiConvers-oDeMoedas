@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="/assets/dollar.png" type="image/x-icon">
+    <title>Conversor de Moedas</title>
+</head>
+
+<body>
+    <main>
+        <div class="caixa">
+            <h1>Conversor de Moedas</h1>
+            <div class="conversor">
+                <label for="valor"></label>
+                <input type="number" id="valor" placeholder="Digite o valor">
+                 
+             
+                <img src="./assets/bandeira.png" alt="" id="img1">
+                <select name="deMoeda" id="deMoeda"></select>
+
+                <span class="reverse-arrow">
+                    <img src="./assets/reverse-arrow.png" alt="inverter" onclick="inverter()">
+                </span>
+                
+                
+                <img src="./assets/bandeira.png" alt="" id="img2">
+                <select name="paraMoeda" id="paraMoeda"></select>
+
+                   
+
+                <button type="submit" id="bnt" onclick="converterMoeda()">Converter</button>
+                <div id="resultado">res</div>
+            </div>
+        </div>
+    </main>
+    <script src="./app.js" ></script>
+</body>
+
+
+</html>
