@@ -1,23 +1,58 @@
-﻿# ApiConversor De Moedas
+# 💱 API Conversor de Moedas
 
-💱 Conversor de Moedas
-Um pequeno projeto de conversor de moedas desenvolvido com HTML, CSS e JavaScript, que consome uma API de câmbio para obter taxas atualizadas em tempo real.
+![Status](https://img.shields.io/badge/status-concluído-brightgreen)
+![JavaScript](https://img.shields.io/badge/JavaScript-Frontend-yellow)
+![API](https://img.shields.io/badge/API-Externa-blue)
 
-🚀 Funcionalidades
-Interface simples e responsiva em HTML e CSS
+---
 
-Conversão dinâmica de valores entre diferentes moedas
+## 📌 Sobre o Projeto
 
-Consumo de API externa para buscar taxas de câmbio atualizadas
+Aplicação web de conversão de moedas desenvolvida com **HTML, CSS e JavaScript**, que consome uma **API externa de câmbio** para obter taxas atualizadas em tempo real.
 
-📦 Tecnologias utilizadas
-HTML5
+O sistema permite ao usuário realizar conversões rápidas entre diferentes moedas, oferecendo uma interface simples, responsiva e eficiente.
 
-CSS3
+---
 
-JavaScript 
+## 🚀 Funcionalidades
 
-API de câmbio 
+- 💱 Conversão de valores entre múltiplas moedas  
+- 🔄 Atualização em tempo real via API externa  
+- 📱 Interface responsiva  
+- ⚡ Resposta rápida e dinâmica sem recarregar a página  
 
-<img width="939" height="935" alt="Captura de tela 2025-11-17 110903" src="https://github.com/user-attachments/assets/c1e0f132-4978-4784-ad9a-2a524e31e255" />
+---
 
+## 🛠️ Tecnologias Utilizadas
+
+- **HTML5**
+- **CSS3**
+- **JavaScript (Vanilla JS)**
+- **API de Câmbio (Exchange Rate API ou similar)**
+
+---
+
+## 🧠 Conceitos Aplicados
+
+- Consumo de API REST  
+- Manipulação de DOM  
+- Programação assíncrona (`fetch` / `async/await`)  
+- Tratamento de dados em tempo real  
+
+---
+
+## 🖼️ Demonstração
+
+![Tela do Sistema](https://github.com/user-attachments/assets/c1e0f132-4978-4784-ad9a-2a524e31e255)
+
+---
+
+## ⚙️ Como Executar
+
+1. Clone o repositório:
+```bash
+git clone https://github.com/seu-usuario/seu-repositorio.git
+````
+Acesse a pasta do projeto:
+cd seu-repositorio
+Abra o arquivo index.html no navegador
